@@ -18,6 +18,7 @@ function App() {
     })
     setNombre('')
     setComentario('')
+    console.log(enviar)
   }
 
   return (
@@ -143,6 +144,7 @@ function App() {
       <section id="spacer"></section>
     </>
   )
+  
 }
 
 export default App
